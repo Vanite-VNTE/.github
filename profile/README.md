@@ -1,6 +1,6 @@
-<a href="https://vanite.org/"><img align="right" width="32%" src="https://vanite.org/assets/work-field.webp" alt="Visit the Vanite website"></a>
-
 # Vanite
+
+<a href="https://vanite.org/"><img align="right" width="32%" src="https://vanite.org/assets/work-field.webp" alt="Visit the Vanite website"></a>
 
 Vanite is a proof-of-work testnet. While mining blocks, you can also check each candidate address for a pattern you choose, such as an address ending in `cafe`.
 
