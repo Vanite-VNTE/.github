@@ -8,4 +8,6 @@ Vanite public testnet v3 lets you mine blocks and check each candidate address f
 - **Search for a friend.** Your friend creates a fresh request for one address and shares the public file. You return a match receipt, and they recover the spending key with the secret they kept.
 - **Fill a bounty.** A buyer locks test VNTE for a matching prefix or suffix. The finder signs one claim. The chain verifies the work and pays the finder when the claim succeeds before the deadline.
 
-[Visit vanite.org](https://vanite.org/) · [Join public v3](https://github.com/Vanite-VNTE/vanite-docs/blob/main/TESTNET.md) · [Node 0.3.0](https://github.com/Vanite-VNTE/vanite-node/releases/tag/v0.3.0) · [Desktop and tools 0.4.0](https://github.com/Vanite-VNTE/vanite-tools/releases/tag/v0.4.0) · [Block explorer](https://explorer.vanite.org/)
+Desktop and Reference Miner v0.7.0 can earn pool shares while searching for any of these matches. Choose **Pool + search (TLS)** on port `3444`. The public wallet RPC lets you send VNTE, post bounties and claim matches without running a node. To solo mine, connect to your own v3 node. [Desktop and Reference Miner downloads](https://github.com/Vanite-VNTE/vanite-tools/releases/tag/v0.7.0) · [Pool setup and payouts](https://github.com/Vanite-VNTE/vanite-docs/blob/main/POOL.md)
+
+[Vanite website](https://vanite.org/) · [Public testnet guide](https://github.com/Vanite-VNTE/vanite-docs/blob/main/TESTNET.md) · [Node v0.3.0](https://github.com/Vanite-VNTE/vanite-node/releases/tag/v0.3.0) · [Block explorer](https://explorer.vanite.org/)
